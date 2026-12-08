@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waves Park Derby — Wuxi Waves vs Harbor Reds</title>
+<style>
+  body {
+    margin: 0;
+    background: #06281c;
+    color: #f8fafc;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+  h1 {
+    font-size: 20px;
+    margin: 14px 0 4px;
+    letter-spacing: 1px;
+  }
+  p.sub {
+    margin: 0 0 10px;
+    color: #a7f3d0;
+    font-size: 13px;
+  }
+  canvas {
+    background: #1d8f4f;
+    border: 3px solid #facc15;
+    border-radius: 6px;
+    max-width: 96vw;
+    height: auto;
+  }
+  p.help {
+    margin: 10px 0 20px;
+    color: #d1fae5;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.6;
+  }
+  p.help b { color: #facc15; }
+</style>
+</head>
+<body>
+<h1>WAVES PARK DERBY</h1>
+<p class="sub">Wuxi Waves vs Harbor Reds — a 2-minute, 5-a-side original football game</p>
+<canvas id="game" width="960" height="600"></canvas>
+<p class="help">
+  <b>WASD / arrows</b> move &nbsp;•&nbsp; <b>Shift</b> sprint (watch stamina) &nbsp;•&nbsp;
+  <b>Click</b> pass towards the click &nbsp;•&nbsp; <b>Hold Space</b>, release to shoot<br>
+  First to 3 goals wins, or the whistle at 2:00 decides it. Press <b>R</b> to play again.
+</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
